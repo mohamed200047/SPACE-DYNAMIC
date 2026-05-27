@@ -1,0 +1,763 @@
+/*start general style*/
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-width: 320px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.sticky {
+    padding: 20px 0;
+    background-color: #ddd;
+    color: #000;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.link {
+    color: #fff;
+}
+
+ul {
+    list-style: none;
+}
+
+.subtitle {
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 23px;
+    color: #2a2a2a;
+}
+
+.subhead {
+    color: #33ccc5;
+    text-transform: uppercase;
+    margin-bottom: 1em;
+    display: block;
+    font-weight: 700;
+}
+
+.subtext {
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.title {
+    text-transform: capitalize;
+    font-weight: 900;
+    color: #2a2a2a;
+}
+
+.text {
+    font-size: 17px;
+    line-height: 1.8em;
+    margin: 1.5em 0;
+}
+
+.bolder {
+    font-size: 1.2em;
+    font-weight: bolder;
+}
+
+.line {
+    border: 1px solid #ddd;
+    margin: 1.2em auto;
+    width: 30%;
+}
+
+.hide {
+    display: inline-block;
+    display: none !important;
+}
+
+.red {
+    color: #fe3f40;
+}
+
+.green.link {
+    cursor: pointer;
+}
+
+.blue {
+    color: #03a4ed;
+}
+
+.bton {
+    text-align: center;
+    color: #fff;
+    border-radius: 20px 20px;
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+
+.home,
+.features,
+.about,
+.services,
+.portfolio,
+.contact-us {
+    margin-bottom: 8em;
+}
+
+
+/*end general style*/
+
+
+/* start navbar style */
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    padding: 1.7em 0;
+    background-color: #fafafa;
+    color: #2a2a2a;
+    z-index: 5;
+}
+
+.navbar .nav-link {
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar .nav-link.active {
+    color: #fe3f40;
+    background: #d1f3ff;
+}
+
+.navbar .nav-link:hover {
+    color: #fe3f40;
+    background: #d1f3ff;
+}
+
+.brand-name {
+    text-transform: capitalize;
+}
+
+.brand-seo,
+.brand-name {
+    font-weight: 800;
+    font-size: 1.5em;
+}
+
+.brand-seo {
+    text-transform: uppercase;
+}
+
+.navbar .navbar-content {
+    display: flex;
+}
+
+.navbar .navbar-nav {
+    flex-direction: row;
+}
+
+.navbar li {
+    margin-left: 1.5em;
+}
+
+.navbar li .nav-link {
+    font-weight: 500;
+    color: #2a2a2a;
+    text-transform: capitalize;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.navbar .bton {
+    background-color: #fe3f40;
+    transition: all .5s;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.navbar .bton:hover {
+    background-color: #03a4ed;
+}
+
+.close-nav,
+.open-nav {
+    display: none;
+}
+
+
+/*end style navbar*/
+
+
+/*start style home*/
+
+.home {
+    padding: 13em 0;
+    height: 47em;
+    position: relative;
+    overflow: hidden;
+}
+
+.home .row,
+.info {
+    padding: 0;
+    margin: 0;
+}
+
+.home .inner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    padding: 5.6em 0;
+}
+
+.home .round {
+    left: 0;
+}
+
+.home .bton {
+    margin: 3em 0;
+    letter-spacing: 1px;
+    background: #fff;
+    color: #fe3f40;
+    top: -2.5em;
+    right: 8%;
+}
+
+.home .title {
+    font-weight: 700;
+    font-size: 3em;
+    margin: .6em 0;
+}
+
+.home .subtitle {
+    font-weight: 500;
+    font-size: 17px;
+    text-transform: uppercase;
+}
+
+.home .address {
+    position: relative;
+}
+
+.home .address .search,
+.home .address .bton {
+    position: absolute;
+}
+
+.home .address .search {
+    min-width: 94%;
+    outline: none;
+    border: none;
+    background: #03a4ed;
+    padding: 1em;
+    margin: 0;
+    border-radius: 30px;
+    right: 0;
+    left: 0;
+}
+
+
+/*end style home*/
+
+
+/*start style about*/
+
+.about {
+    line-height: 2em;
+}
+
+.about {
+    background-image: url(../images/about-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 9em 0;
+    color: #fff;
+}
+
+.about-photo {
+    width: 85%;
+}
+
+.about .subtitle {
+    color: #fff;
+}
+
+.about .text {
+    margin-bottom: 2em;
+}
+
+
+/* end style about  */
+
+
+/* start style services */
+
+.services .services-photo {
+    width: 90%;
+}
+
+.services .title {
+    width: 12em;
+    line-height: 1.4em;
+    font-weight: 700;
+}
+
+
+/* end style services */
+
+
+/* start style portfolio */
+
+.portfolio .title {
+    width: 50%;
+    line-height: 1.7em;
+    font-weight: 700;
+    font-size: 2em;
+}
+
+.portfolio .station {
+    position: relative;
+    margin: 4em auto;
+    top: 0;
+    transition: top .5s ease-in-out;
+}
+
+.station:hover {
+    position: relative;
+    backface-visibility: hidden;
+    top: 7em;
+}
+
+.portfolio .station-pic {
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    padding: 2em;
+    transition: all .5s ease;
+}
+
+.portfolio .station-content {
+    background: #fe3f40;
+    color: #fff;
+    position: absolute;
+    width: 87%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    border-radius: 10px;
+    padding: 10% 3%;
+    top: 0;
+    bottom: 1em;
+    z-index: -8;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 1s ease-in-out;
+}
+
+.station:hover .station-content {
+    top: -11em;
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* end style portfolio */
+
+
+/* start style blog */
+
+.blog .title {
+    width: 94%;
+    line-height: 1.5em;
+    top: 72px;
+    position: relative;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.blogmmm {
+    position: relative;
+}
+
+.blog .blog-picture {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.blog .detail {
+    color: #afafaf;
+    margin: 0 .5em;
+}
+
+.blog .icon {
+    display: inline-block;
+    width: 46%;
+}
+
+.blog .subtitle {
+    margin-top: 1em;
+}
+
+.blog .info {
+    position: relative;
+    padding: 1em 1em;
+    margin-top: -7em;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 84%;
+    margin-bottom: 2em;
+}
+
+.blog .text {
+    margin: 1em 0;
+}
+
+.blog .bton {
+    background-color: #03a4ed;
+    color: #fff;
+}
+
+.blog .list-info .icon {
+    width: 100%;
+}
+
+.list-info,
+.list-picture {
+    margin-bottom: 2em;
+}
+
+.list-picture .list-info-picture {
+    border-radius: 15px;
+}
+
+
+/* end style blog  */
+
+
+/*start style message*/
+
+.message {
+    background-image: url(../images/contact-bg.png);
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 7em 0em;
+    color: #fff;
+}
+
+.message .title {
+    color: #fff;
+    line-height: 1.7em;
+    font-weight: 700;
+    font-size: 1.9em;
+}
+
+.message .our-message {
+    padding-right: 9.4%;
+    margin: 11% 0;
+}
+
+.message .subtitle {
+    letter-spacing: normal;
+    display: inline-block;
+    color: #fff;
+}
+
+.message .calling {
+    display: inline-block;
+}
+
+.message .icon {
+    font-size: 1.2em;
+    background: #fff;
+    color: red;
+    padding: 0.5em;
+    margin: 0 1em;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.contact {
+    border-radius: 15px;
+    background-color: #fff;
+    text-align: center;
+    margin: 0 auto;
+    padding: 3em;
+}
+
+.contact .person,
+.mail {
+    min-width: 45%;
+}
+
+.contact .person {
+    margin-bottom: 2em;
+}
+
+.contact .person,
+.mail,
+.writen {
+    background-color: #d1f3ff;
+    outline: none;
+    width: 100%;
+    border-radius: 20px 20px;
+    border: 1px solid #ddd;
+    padding: .75em;
+    margin-bottom: 2em;
+}
+
+.message .bton {
+    background-color: #03a4ed;
+    color: #fff;
+}
+
+
+/*end style message*/
+
+
+/* start style footer */
+
+.blog,
+.message,
+.footer {
+    margin-bottom: 3em;
+}
+
+.footer .text {
+    width: 45%;
+    font-size: 15px;
+    margin: auto;
+    color: #2a2a2a;
+}
+
+.footer .red {
+    cursor: pointer;
+}
+
+
+/* end style footer */
+
+@media screen and (max-width:320px) {
+    .about {
+        height: 82rem !important;
+    }
+    .about .side-left {
+        margin-top: 8em !important;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .about .side-left {
+        margin-top: -5em;
+    }
+    .navbar .container {
+        padding-right: 35px;
+        padding-left: 15px;
+    }
+}
+
+@media screen and (min-width:576px) and (max-width:766px) {
+    .about {
+        height: 69rem !important;
+    }
+    .about .side-left {
+        margin-top: -6em;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .navbar .nav-content {
+        display: none;
+    }
+    .home .title {
+        line-height: 1.4em;
+    }
+    .home .home-side-left {
+        padding: 14em 1em 6em 1em;
+    }
+    .home .search {
+        width: 100%;
+    }
+    .home .address .bton {
+        right: 2%;
+    }
+    .services .services-pic {
+        text-align: center;
+    }
+    .services .services-content {
+        text-align: center;
+    }
+    .services .title {
+        text-align: center;
+        width: 100%;
+        margin: 1em auto;
+    }
+    .portfolio .title {
+        width: 100%;
+        line-height: normal;
+    }
+    .blog .list-info {
+        text-align: left;
+        margin-bottom: 0;
+    }
+    .blog .list-info-picture {
+        margin-bottom: 3em;
+        width: 100%;
+    }
+    .blogmmm {
+        margin-bottom: 2em;
+    }
+    .blog .list-picture {
+        margin-bottom: 2em;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    .navbar .nav-link {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+    .about .side-left {
+        margin-top: -6em;
+    }
+    .services {
+        text-align: center;
+    }
+    .services .title,
+    .portfolio .title {
+        width: auto;
+        margin: 1.5em auto;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .navbar .bton {
+        display: none;
+    }
+    .home {
+        height: auto;
+        text-align: center;
+        padding: 0;
+        margin: 0;
+    }
+    .home .title {
+        line-height: 1.4em;
+    }
+    .home .home-side-left {
+        padding: 14em 1em 6em 1em;
+    }
+    .home .search {
+        width: 100%;
+    }
+    .home .address .bton {
+        right: 2%;
+    }
+    .about {
+        padding: 0;
+        margin: 0;
+        background-image: none;
+        height: 70rem;
+    }
+    .about .about-photo {
+        width: 20em;
+    }
+    .about .parent-station {
+        position: relative;
+    }
+    .about .side-left {
+        position: absolute;
+        top: 54em;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        text-align: center;
+    }
+    .about .sidepic {
+        margin: 0;
+        padding: 0;
+    }
+    .about .side-right {
+        position: absolute;
+        top: 0;
+        right: 0;
+        left: 0;
+        margin: auto;
+    }
+    .about .item {
+        background: linear-gradient(105deg, rgba(255, 77, 30, 1) 0%, rgba(255, 44, 109, 1) 100%);
+        border-radius: 20px;
+    }
+    .about .text {
+        padding: 0;
+        margin: 0;
+    }
+    .about .parent-station {
+        position: relative;
+    }
+    .about .item {
+        margin: auto;
+        margin-bottom: 2em;
+        padding: 2em;
+    }
+    .blog-pic {
+        display: none;
+    }
+    .blog {
+        text-align: center;
+    }
+    .blog .title {
+        width: 100%;
+        text-align: center;
+        position: initial;
+        margin-bottom: 1em;
+    }
+    .blog .info {
+        width: 100%;
+        text-align: left;
+    }
+    .blog .icon {
+        width: 32%;
+    }
+    .blog .list-info {
+        text-align: left;
+    }
+    .message .our-message {
+        text-align: center;
+        padding: 0 3%;
+        margin: 0;
+    }
+    .message .calling {
+        display: inline-block;
+        padding: 5% 18%;
+    }
+    .message .subtitle {
+        margin-bottom: 1em;
+    }
+    .message .contact {
+        margin: 5% 3%;
+    }
+    .footer .text {
+        width: 72%;
+        position: relative;
+    }
+    .home,
+    .about,
+    .services,
+    .blog,
+    .portfolio,
+    .message,
+    .footer {
+        margin-bottom: 3em;
+        padding: 0 5%;
+    }
+}
